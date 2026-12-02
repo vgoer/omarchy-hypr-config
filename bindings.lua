@@ -151,6 +151,9 @@ o.bind("CTRL + X", "Universal cut", send_shortcut_once("CTRL", "X"))
 o.bind("CTRL + SHIFT + V", "Clipboard manager", { panel = "omarchy.clipboard" })
 
 
+-- kando 
+o.bind("CTRL + SHIFT + D", "Kando Menu", hl.dsp.global("menu.kando.Kando:example-menu"))
+
 -- =====================================
 -- Layouts
 -- =====================================

@@ -27,6 +27,7 @@ require("hypr.bindings")
 require("hypr.looknfeel")
 require("hypr.autostart")
 require("hypr.rules.floating-terminal")
+require("hypr.rules.kando")
 -- Toggle config flags dynamically.
 require("default.hypr.toggles")
 
