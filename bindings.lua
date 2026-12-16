@@ -23,6 +23,9 @@ o.bind("SUPER + N", "Omacale notifications sidebar", "omarchy-shell omacale side
 o.bind("SUPER + U", "Omacale quick toggles", "omarchy-shell omacale utilities")
 o.bind("SUPER + SHIFT + ESCAPE", "Omacale session menu", "omarchy-shell omacale session")
 o.bind("SUPER + SHIFT + I", "Omacale settings", "omarchy-shell omacale settings")
+-- Serpantinum's Wi-Fi / Bluetooth / Ethernet panel, in the top-right corner.
+-- The status icons and Super+Ctrl+N / B stay on the list popouts.
+-- o.bind("SUPER + ALT + N", "Omacale network panel", "omarchy-shell omacale popout netorbit")
 
 -- ── Dashboard tabs ──────────────────────────────────────────────────────────
 
@@ -42,6 +45,9 @@ o.bind("SUPER + CTRL + G", "Game launcher", { panel = "goer.gamelauncher" })
 -- Omarchy's code:10..18 loop leaves free.
 
 o.bind("SUPER + CTRL + code:19", "Omacale bar focus", "omarchy-shell omacale barFocus")
+
+-- Serpantinum's Wi-Fi / Bluetooth / Ethernet panel, in the top-right corner.
+o.bind("SUPER + ALT + N", "Omacale network panel", "omarchy-shell omacale popout netorbit")
 
 
 
@@ -152,7 +158,6 @@ o.bind("CTRL + SHIFT + C", "Universal copy", universal_clipboard_shortcut("CTRL"
 o.bind("CTRL + V", "Universal paste", universal_clipboard_shortcut("CTRL", "V", "CTRL SHIFT", "V"))
 o.bind("CTRL + X", "Universal cut", send_shortcut_once("CTRL", "X"))
 o.bind("CTRL + SHIFT + V", "Clipboard manager", { panel = "omarchy.clipboard" })
-
 
 -- kando 
 o.bind("CTRL + SHIFT + D", "Kando Menu", hl.dsp.global("menu.kando.Kando:example-menu"))
