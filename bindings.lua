@@ -81,7 +81,7 @@ o.rebind("SUPER + RETURN", "Terminal",{
 })
 
 o.rebind("SUPER + SHIFT + RETURN", "Floating Terminal", {
-    launch = "kitty --class kitty"
+    launch = "kitty --class kitty-floot"
 })
 
 o.rebind("SUPER + Q", "Browser", { omarchy = "browser" })
