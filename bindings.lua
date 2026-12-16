@@ -30,6 +30,9 @@ o.bind("SUPER + ALT + D", "Omacale media", "omarchy-shell omacale dashboardTab m
 o.bind("SUPER + ALT + P", "Omacale performance", "omarchy-shell omacale dashboardTab performance")
 o.bind("SUPER + E", "File manager", { omarchy = "nautilus" })
 
+-- HyDE's game launcher, as an Omarchy overlay. Super+G is window grouping.
+o.bind("SUPER + CTRL + G", "Game launcher", { panel = "goer.gamelauncher" })
+
 -- ── Keyboard ────────────────────────────────────────────────────────────────
 -- Omarchy's own SUPER + CTRL + A/B/W/P and 1..9 already open Omacale's popouts
 -- (1..9 count the third-party widgets in the plugin pill). This one is the
