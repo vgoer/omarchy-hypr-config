@@ -1,6 +1,6 @@
 -- Floating terminal window rule
 
-o.window("^(kitty)$", {
+o.window("^(kitty-floot)$", {
     float = true,
     size = "800 600",
     center = true,
